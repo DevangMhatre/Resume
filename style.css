@@ -1,0 +1,75 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: #eee;
+  margin: 25px;
+  padding: 25px;
+  width: 40%;
+}
+
+/* Box 1 */
+.box-1 {
+  display: flex;
+}
+
+.r1-c1 {
+  width: 90%;
+  text-align: center;
+}
+
+h1 {
+  text-align: center;
+}
+
+img {
+  width: 100px;
+  margin-right: 10px;
+}
+
+/* Box 2 */
+p {
+  width: 95%;
+  letter-spacing: 0.15px;
+}
+
+/* Box 3 */
+table {
+  width: 90%;
+  table-layout: auto;
+}
+
+table,
+th,
+td {
+  border: 1px solid;
+  border-collapse: collapse;
+  padding: 5px;
+}
+
+/* Box 4 */
+.r4-r2 {
+  border: 1px solid;
+}
+
+dl {
+  margin: 0;
+}
+
+.flex-table {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid;
+}
+
+dt {
+  border-right: 1px solid;
+  padding-right: 8px;
+}
+
+.r4-r2 dl:last-child .flex-table {
+  border-bottom: none;
+}
